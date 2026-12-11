@@ -1,11 +1,10 @@
 {
   "name": "qi-apps",
   "displayName": "Qi Apps",
-  "version": "1.0.8",
+  "version": "1.0.9",
   "description": "Build secure business apps that share users and data - no coding required.",
   "author": {
-    "name": "Jordan",
-    "email": "Jordan.coulam@cutlerit.co.uk"
+    "name": "Jordan"
   },
   "homepage": "https://qi.dev/",
   "documentationUrl": "https://qi.dev/",
@@ -13,6 +12,5 @@
   "privacyPolicyUrl": "https://qi.dev/privacy",
   "termsOfServiceUrl": "https://qi.dev/terms",
   "license": "Proprietary",
-  "skills": "./skills/",
-  "mcpServers": "./.mcp.json"
+  "skills": "./skills/"
 }

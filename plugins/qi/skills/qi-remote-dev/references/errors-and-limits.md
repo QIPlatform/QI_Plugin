@@ -49,4 +49,4 @@ Project creation is limited to 100 requests per hour per user/tenant. `create_pr
 
 Deployment plans expire after 10 minutes and are single-use. Deployment preparation and deployment each allow 100 requests per hour per user/tenant/project. DataPack list page size is 1-100; application logs accept 1-500 entries and a 1-1440 minute range. New deployment/DataPack/log OAuth scopes require reconnecting the plugin.
 
-Protected paths include `.git`, `.qi`, `.ssh`, environment files, secrets and private keys, SQLite/database files, production appsettings, and generated `bin`, `obj`, `node_modules`, and `wwwroot` directories.
+Protected paths include version-control metadata, platform-managed configuration, authentication material, secrets and private keys, database storage, production configuration, compiled output, dependency directories and generated static assets. Do not read, modify or bypass protected paths. Use the dedicated QI migration and build tools for authorized database and build operations.

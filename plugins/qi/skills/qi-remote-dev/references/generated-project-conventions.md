@@ -6,7 +6,7 @@ TypeScript, Vite, shadcn/Radix, Tailwind CSS, React Router, ASP.NET Core 8, SQLi
 ## Before the first write
 
 - Build on the template already present at `/workspace/code`; do not recreate the project.
-- Read `README.md`, `MyApp.csproj`, `Program.cs`, `appsettings.json`, `Data/AppDbContext.cs`,
+- Read `README.md`, `MyApp.csproj`, `Program.cs`, the existing application configuration (preserving managed values), `Data/AppDbContext.cs`,
   `ClientApp/src/App.tsx`, `ClientApp/src/index.css`, `ClientApp/src/services/api.ts`, and the
   Header, Sidebar, MobileTabNav, and ThemeProvider components.
 - Preserve QI authentication, DataPack, connector, branding, preview, static-file, and SPA fallback integration.

@@ -2,8 +2,7 @@
   "name": "qi-environments",
   "description": "Qi Apps plugins for production and staging business app development.",
   "owner": {
-    "name": "Cutler IT",
-    "email": "plugin-support@qi.dev"
+    "name": "Jordan"
   },
   "plugins": [
     {

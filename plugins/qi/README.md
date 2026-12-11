@@ -20,21 +20,6 @@ connects to **https://app.qi.dev/mcp** using MCP server **qi**. Complete QI's OA
 sign-in when Claude requests authentication. The connection is bound to the authorized
 tenant; reconnect to change tenants. No credentials are bundled with this plugin.
 
-For local Claude Code testing, run these commands from this plugin's folder
-(the folder containing this README, or the root of the extracted plugin ZIP):
-
-```bash
-claude plugin validate . --strict
-claude --plugin-dir .
-```
-
-If you cloned the marketplace repository, run these commands from its root instead:
-
-```bash
-claude plugin marketplace add .
-claude plugin install qi-apps@qi-environments
-```
-
 ## Example prompts
 
 - Turn our measurement spreadsheets into an app for any device, with built-in calculations and saved, searchable results.
