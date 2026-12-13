@@ -1,10 +1,10 @@
 {
   "name": "qi-apps",
   "displayName": "Qi Apps",
-  "version": "1.0.10",
+  "version": "1.0.11",
   "description": "Build secure business apps that share users and data - no coding required.",
   "author": {
-    "name": "Jordan"
+    "name": "Cutler IT"
   },
   "homepage": "https://qi.dev/",
   "documentationUrl": "https://qi.dev/",
