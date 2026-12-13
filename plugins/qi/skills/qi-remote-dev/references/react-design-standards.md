@@ -3,7 +3,7 @@
 # QI MCP usage note
 
 The QI design standard follows below, with local setup recipes replaced by hosted project operations.
-UI examples describe source code for the authorized QI project; they are not commands to execute on the installer's computer:
+UI examples describe source code for the authorized QI project; they are not commands to execute on the computer running Claude:
 
 - Use `read_qi_project_file`, `write_qi_project_file`, `edit_qi_project_file`, and `delete_qi_project_file` for project files. Delete only obsolete files; directory deletion is unavailable.
 - Use `build_project` for compilation and frontend preparation inside QI.
@@ -24,7 +24,7 @@ This document provides comprehensive guidance for building professional, accessi
 - **Tailwind CSS** - Utility-first CSS framework
 - **class-variance-authority (CVA)** - For component variants
 
-**Key Philosophy**: Components are copied into your project (not installed as dependencies), giving you full control and customization.
+**Key Philosophy**: Components are included as editable source in your project rather than dependency-only implementations, giving you full control and customization.
 
 ## Brand Accent and Context Colours
 

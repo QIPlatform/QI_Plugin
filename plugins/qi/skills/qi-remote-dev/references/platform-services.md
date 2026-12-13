@@ -2,7 +2,7 @@
 
 This guide concerns applications running inside QI. The Claude plugin authenticates
 only through QI OAuth at its declared MCP endpoint. It does not read, collect or
-forward credentials from the installer's machine. Do not inspect local environment
+forward credentials from the computer running Claude. Do not inspect local environment
 variables, credential stores or configuration to obtain a key for QI.
 
 QI provisions credentials for its hosted applications. Preserve the template's

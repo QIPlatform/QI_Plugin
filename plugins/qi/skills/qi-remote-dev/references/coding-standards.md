@@ -10,7 +10,7 @@ computer running Claude. Use the declared QI MCP tools for remote project operat
 - Extend the existing project template. Preserve its authentication, tenant scope,
   platform integrations, navigation, branding and application lifecycle.
 - Keep one main .NET project at the workspace root and the frontend in ClientApp.
-- Use React, TypeScript, Vite, shadcn/Radix, Tailwind, React Router, ASP.NET Core 8,
+- Use React, TypeScript, Vite, shadcn/Radix, Tailwind, React Router, ASP dot NET Core 8,
   SQLite and Entity Framework Core, following the generated project's conventions.
 - Implement every accepted requirement with working behavior rather than placeholders.
 - For entity-based apps, provide create, read, update and delete flows unless the
@@ -57,7 +57,7 @@ computer running Claude. Use the declared QI MCP tools for remote project operat
   The root build handles the declared frontend build. No separate local shell is needed.
 - Use get_application_logs for runtime failures. Add focused diagnostic logging to
   the hosted application when needed, without logging secrets or sensitive content.
-- Do not enumerate environment variables or inspect the installer's credential stores.
+- Do not enumerate environment variables or inspect credential stores on the computer running Claude.
   Do not run local dependency repair, container commands or development servers.
 - If the available tools cannot perform a necessary repair, report the specific
   limitation instead of bypassing the project or tool boundaries.

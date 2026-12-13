@@ -46,7 +46,7 @@ execute the project's code and restore its declared dependencies.
 
 Connect through QI's OAuth sign-in. This plugin does not read credentials or list
 environment variables on your computer, and it does not require a local API key.
-QI manages hosted application credentials separately from the Claude installation;
+QI manages hosted application credentials separately from the computer running Claude;
 keep credential handling inside the application's existing platform integrations.
 Do not paste credentials into chat or project files. See the privacy policy for
 QI's storage, retention and data-handling terms.

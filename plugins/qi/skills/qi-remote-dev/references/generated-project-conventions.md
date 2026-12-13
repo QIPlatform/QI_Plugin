@@ -1,7 +1,7 @@
 # Generated QI project conventions
 
 These requirements are mandatory for generated applications. The standard stack is React,
-TypeScript, Vite, shadcn/Radix, Tailwind CSS, React Router, ASP.NET Core 8, SQLite, and EF Core.
+TypeScript, Vite, shadcn/Radix, Tailwind CSS, React Router, ASP dot NET Core 8, SQLite, and EF Core.
 
 ## Before the first write
 
@@ -14,7 +14,7 @@ TypeScript, Vite, shadcn/Radix, Tailwind CSS, React Router, ASP.NET Core 8, SQLi
 
 ## Architecture and data
 
-- Store domain records through the generated ASP.NET API, EF Core, and SQLite database at `/data/app.db`.
+- Store domain records through the generated ASP dot NET API, EF Core, and SQLite database at `/data/app.db`.
 - Use browser storage only for non-domain UI preferences such as the selected theme.
 - Implement complete create, read, update, and delete flows for entity-based apps unless read-only was explicitly requested.
 - Use typed frontend API services; do not put persistence or all application logic in one large React component.
